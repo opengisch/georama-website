@@ -58,7 +58,7 @@ b, strong {
   }
 
   .navbar.sticky-top .navbar-brand img {
-    width: 120px;
+    width: 90px;
     transition: width 200ms ease;
   }
 
@@ -470,7 +470,7 @@ b, strong {
 }
 
 #about.section-contour {
-  aspect-ratio: 2550 / 2000;
+  aspect-ratio: 2300 / 1000;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -491,8 +491,8 @@ b, strong {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("/images/bottom_waves_1.svg") center / 100% 100% no-repeat;
-  opacity: 1;
+  background: url("/images/bottom_waves_1-2.svg") center / 100% 100% no-repeat;
+  opacity: 0.4;
   z-index: 0;
 }
 
