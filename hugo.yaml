@@ -39,18 +39,12 @@ menu:
   main:
     - name: Resources
       url: https://opengisch.github.io/georama/
-      weight: 20
-      params:
-        target: _blank
-
-    - name: Github
-      url: "https://github.com/opengisch/georama"
-      weight: 30
+      weight: 10
       params:
         target: _blank
 
     - name: Contact
       url: "https://opengis.ch/contact"
-      weight: 30
+      weight: 20
       params:
         target: _blank
