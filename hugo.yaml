@@ -37,7 +37,7 @@ params:
 
 menu:
   main:
-    - name: Resources
+    - name: Documentation
       url: https://opengisch.github.io/georama/
       weight: 10
       params:
