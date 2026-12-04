@@ -579,6 +579,16 @@ footer hr {
   }
 }
 
+// Tablets: the 15rem pull-up of #about overlaps a big part of its short
+// (aspect-ratio based) height, so the centred credits text ends up behind the
+// sandbox panel. Pad the overlapped area so the text starts below it; the
+// aspect-ratio only acts as a minimum, so the section grows to fit.
+@media (min-width: 768px) and (max-width: 991.98px) {
+  #about.section-contour {
+    padding-top: 15rem;
+  }
+}
+
 // gith badge in the home page navbar (see docs/github-badge.md)
 .navbar-github-badge .github-badge {
   --github-badge-padding: 5px 16px 5px 10px;
