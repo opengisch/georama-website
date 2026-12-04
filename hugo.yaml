@@ -37,20 +37,14 @@ params:
 
 menu:
   main:
-    - name: Demo
-      url: https://demo.georama.io
+    - name: Documentation
+      url: https://opengisch.github.io/georama/
       weight: 10
-      params:
-        target: _blank
-
-    - name: Resources
-      url: https://docs.georama.io/
-      weight: 20
       params:
         target: _blank
 
     - name: Contact
       url: "https://opengis.ch/contact"
-      weight: 30
+      weight: 20
       params:
         target: _blank

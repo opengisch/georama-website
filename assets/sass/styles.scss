@@ -58,7 +58,7 @@ b, strong {
   }
 
   .navbar.sticky-top .navbar-brand img {
-    width: 120px;
+    width: 90px;
     transition: width 200ms ease;
   }
 
@@ -334,6 +334,49 @@ b, strong {
   text-decoration: underline;
 }
 
+.sandbox-panel {
+  position: relative;
+  z-index: 2; // the footer (#about) is pulled up with a negative margin and would cover the button
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 1.5px dashed #7c993d;
+  border-radius: 24px;
+  background: var(--bs-body-bg);
+}
+
+.sandbox-title {
+  font-size: clamp(1.75rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--bs-body-color);
+}
+
+.sandbox-highlight {
+  color: #7c993d;
+}
+
+.sandbox-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 12px;
+  background: #f1f1ea;
+  font-weight: 500;
+
+  .bi {
+    color: #7c993d;
+  }
+}
+
+[data-bs-theme="dark"] .sandbox-pill {
+  background: var(--brand-cream);
+}
+
+.sandbox-button {
+  width: 100%;
+  max-width: 350px;
+}
+
 .section-extensibility {
   position: relative;
   width: 100vw;
@@ -427,7 +470,7 @@ b, strong {
 }
 
 #about.section-contour {
-  aspect-ratio: 2550 / 2000;
+  aspect-ratio: 2300 / 1000;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -448,8 +491,8 @@ b, strong {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("/images/bottom_waves_1.svg") center / 100% 100% no-repeat;
-  opacity: 1;
+  background: url("/images/bottom_waves_1-2.svg") center / 100% 100% no-repeat;
+  opacity: 0.4;
   z-index: 0;
 }
 
@@ -534,4 +577,19 @@ footer hr {
   .cta-panel {
     text-align: center;
   }
+}
+
+// Tablets: the 15rem pull-up of #about overlaps a big part of its short
+// (aspect-ratio based) height, so the centred credits text ends up behind the
+// sandbox panel. Pad the overlapped area so the text starts below it; the
+// aspect-ratio only acts as a minimum, so the section grows to fit.
+@media (min-width: 768px) and (max-width: 991.98px) {
+  #about.section-contour {
+    padding-top: 15rem;
+  }
+}
+
+// gith badge in the home page navbar (see docs/github-badge.md)
+.navbar-github-badge .github-badge {
+  --github-badge-padding: 5px 16px 5px 10px;
 }
