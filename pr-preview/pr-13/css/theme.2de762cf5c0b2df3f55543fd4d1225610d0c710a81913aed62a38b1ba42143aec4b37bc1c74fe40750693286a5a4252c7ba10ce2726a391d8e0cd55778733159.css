@@ -12867,6 +12867,12 @@ footer hr {
   }
 }
 
+@media (min-width: 768px) and (max-width: 991.98px) {
+  #about.section-contour {
+    padding-top: 15rem;
+  }
+}
+
 .navbar-github-badge .github-badge {
   --github-badge-padding: 5px 16px 5px 10px;
 }
