@@ -1,4 +1,5 @@
 ---
+title: "Georama"
 hero:
   eyebrow: ""
   title:
