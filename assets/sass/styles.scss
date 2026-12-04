@@ -470,7 +470,9 @@ b, strong {
 }
 
 #about.section-contour {
-  aspect-ratio: 2300 / 1000;
+  // min-height instead of aspect-ratio: with overflow hidden an aspect-ratio
+  // box can't grow, so the credits text spilled into the footer
+  min-height: calc(100vw * 1000 / 2300);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -499,9 +501,9 @@ b, strong {
 #about div.container {
   position: relative;
   z-index: 1;
-  padding: 40px;
+  padding-top: 40px;
+  padding-bottom: 40px;
   background: none;
-  max-width: 90%;
   color:#000000;
 }
 
@@ -579,11 +581,11 @@ footer hr {
   }
 }
 
-// Tablets: the 15rem pull-up of #about overlaps a big part of its short
+// Tablet and desktop: the 15rem pull-up of #about overlaps a big part of its short
 // (aspect-ratio based) height, so the centred credits text ends up behind the
 // sandbox panel. Pad the overlapped area so the text starts below it; the
 // aspect-ratio only acts as a minimum, so the section grows to fit.
-@media (min-width: 768px) and (max-width: 991.98px) {
+@media (min-width: 768px) {
   #about.section-contour {
     padding-top: 15rem;
   }
